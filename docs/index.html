@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MobaXterm Keygen</title>
+    <link href="https://fonts.googleapis.cnpmjs.org/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      
+      html, body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-size: 16px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        padding: 20px;
+      }
+      
+      .form-wrapper {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        border-radius: 24px;
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        overflow: hidden;
+        width: 100%;
+        max-width: 600px;
+        animation: slideUp 0.6s ease-out;
+      }
+      
+      @keyframes slideUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      
+      form {
+        padding: 50px 40px;
+      }
+      
+      h1 {
+        text-align: center;
+        font-size: 32px;
+        font-weight: 600;
+        color: #2d3748;
+        margin-bottom: 12px;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      
+      .subtitle {
+        text-align: center;
+        color: #718096;
+        font-size: 16px;
+        margin-bottom: 40px;
+        line-height: 1.5;
+      }
+      
+      .form-group {
+        margin-bottom: 28px;
+      }
+      
+      label {
+        display: block;
+        font-weight: 500;
+        color: #4a5568;
+        margin-bottom: 8px;
+        font-size: 14px;
+      }
+      
+      input[type="text"], input[type="number"] {
+        width: 100%;
+        padding: 18px 20px;
+        border: 2px solid #e2e8f0;
+        border-radius: 14px;
+        font-size: 16px;
+        transition: all 0.3s ease;
+        background: #fff;
+        color: #2d3748;
+      }
+      
+      input[type="text"]:focus, input[type="number"]:focus {
+        outline: none;
+        border-color: #667eea;
+        box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        transform: translateY(-2px);
+      }
+      
+      input[type="text"]::placeholder, input[type="number"]::placeholder {
+        color: #a0aec0;
+      }
+      
+      button {
+        width: 100%;
+        padding: 18px;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+        border: none;
+        border-radius: 14px;
+        font-size: 17px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin: 12px 0 32px 0;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      
+      button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+      }
+      
+      button:active {
+        transform: translateY(0);
+      }
+      
+      .divider {
+        height: 1px;
+        background: linear-gradient(to right, transparent, #e2e8f0, transparent);
+        margin: 24px 0;
+      }
+      
+      .github {
+        text-align: center;
+        padding: 16px 0 0 0;
+      }
+      
+      .github a {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        text-decoration: none;
+        color: #4a5568;
+        font-size: 14px;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        padding: 8px 16px;
+        border-radius: 8px;
+      }
+      
+      .github a:hover {
+        color: #667eea;
+        background: rgba(102, 126, 234, 0.1);
+      }
+      
+      .github img {
+        width: 16px;
+        height: 16px;
+        opacity: 0.7;
+        transition: opacity 0.3s ease;
+      }
+      
+      .github a:hover img {
+        opacity: 1;
+      }
+      
+      /* 语言切换按钮 */
+      .language-toggle {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        display: flex;
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+        border-radius: 25px;
+        padding: 6px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+      
+      .lang-btn {
+        padding: 8px 16px;
+        border: none;
+        background: transparent;
+        color: white;
+        border-radius: 20px;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        min-width: 60px;
+        white-space: nowrap;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      
+      .lang-btn.active {
+        background: rgba(255, 255, 255, 0.9);
+        color: #4a5568;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+      
+      .lang-btn:hover:not(.active) {
+        background: rgba(255, 255, 255, 0.1);
+      }
+      
+      /* 响应式设计 */
+      @media (max-width: 480px) {
+        html, body {
+          padding: 16px;
+        }
+        
+        .form-wrapper {
+          border-radius: 16px;
+        }
+        
+        form {
+          padding: 40px 30px;
+        }
+        
+        h1 {
+          font-size: 28px;
+        }
+        
+        input[type="text"], input[type="number"] {
+          padding: 16px 18px;
+        }
+        
+        button {
+          padding: 16px;
+        }
+        
+        .language-toggle {
+          top: 16px;
+          right: 16px;
+          padding: 4px;
+        }
+        
+        .lang-btn {
+          padding: 6px 12px;
+          font-size: 12px;
+          min-width: 50px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 语言切换按钮 -->
+    <div class="language-toggle">
+      <button class="lang-btn active" onclick="switchLanguage('zh')" data-lang="zh">中文</button>
+      <button class="lang-btn" onclick="switchLanguage('en')" data-lang="en">EN</button>
+    </div>
+
+    <div class="form-wrapper">
+      <form id="gen-form">
+        <h1 data-i18n="title">MobaXterm 密钥生成器</h1>
+        <p class="subtitle" data-i18n="subtitle">生成您的 MobaXterm 许可证密钥</p>
+        
+        <div class="form-group">
+          <label for="name" data-i18n="nameLabel">姓名</label>
+          <input type="text" id="name" name="name" data-i18n-placeholder="namePlaceholder" placeholder="请输入您的姓名" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="ver" data-i18n="versionLabel">版本</label>
+          <input type="text" id="ver" name="ver" data-i18n-placeholder="versionPlaceholder" placeholder="请输入版本号 (例如: 25.2)" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="count" data-i18n="countLabel">用户数</label>
+          <input type="number" id="count" name="count" data-i18n-placeholder="countPlaceholder" placeholder="请输入用户数量" value="1" min="1" max="999" required>
+        </div>
+        
+        <button type="submit" data-i18n="generateBtn">生成密钥</button>
+        <p id="status" role="status" aria-live="polite" style="text-align:center;color:#718096;font-size:14px;margin:-20px 0 24px;min-height:20px;"></p>
+        
+        <div class="divider"></div>
+        
+        <div class="github">
+          <a href="https://github.com/iron4rain/MobaXterm-GenKey" target="_blank" rel="noopener noreferrer">
+            <img src="https://github.githubassets.com/favicons/favicon.svg" alt="GitHub">
+            <span data-i18n="githubLink">在 GitHub 上查看</span>
+          </a>
+        </div>
+      </form>
+    </div>
+
+    <script>
+      // 多语言文本配置
+      const translations = {
+        zh: {
+          title: 'MobaXterm 密钥生成器',
+          subtitle: '生成您的 MobaXterm 许可证密钥',
+          nameLabel: '姓名',
+          namePlaceholder: '请输入您的姓名',
+          versionLabel: '版本',
+          versionPlaceholder: '请输入版本号 (例如: 25.2)',
+          countLabel: '用户数',
+          countPlaceholder: '请输入用户数量',
+          generateBtn: '生成密钥',
+          githubLink: '在 GitHub 上查看'
+        },
+        en: {
+          title: 'MobaXterm Keygen',
+          subtitle: 'Generate your MobaXterm license key',
+          nameLabel: 'Name',
+          namePlaceholder: 'Enter your name',
+          versionLabel: 'Version',
+          versionPlaceholder: 'Enter version (e.g., 25.2)',
+          countLabel: 'User Count',
+          countPlaceholder: 'Enter user count',
+          generateBtn: 'Generate Key',
+          githubLink: 'View on GitHub'
+        }
+      };
+
+      // 当前语言
+      let currentLang = 'zh';
+
+      // 语言切换函数
+      function switchLanguage(lang) {
+        currentLang = lang;
+        
+        // 更新按钮状态
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+          btn.classList.remove('active');
+          if (btn.dataset.lang === lang) {
+            btn.classList.add('active');
+          }
+        });
+        
+        // 更新文本内容
+        document.querySelectorAll('[data-i18n]').forEach(element => {
+          const key = element.dataset.i18n;
+          if (translations[lang][key]) {
+            element.textContent = translations[lang][key];
+          }
+        });
+        
+        // 更新占位符
+        document.querySelectorAll('[data-i18n-placeholder]').forEach(element => {
+          const key = element.dataset.i18nPlaceholder;
+          if (translations[lang][key]) {
+            element.placeholder = translations[lang][key];
+          }
+        });
+        
+        // 保存语言偏好
+        localStorage.setItem('preferred-language', lang);
+      }
+
+      // 页面加载时恢复语言偏好
+      document.addEventListener('DOMContentLoaded', function() {
+        const savedLang = localStorage.getItem('preferred-language') || 'zh';
+        switchLanguage(savedLang);
+      });
+
+      // ===== 浏览器端密钥生成逻辑（与 app.py 保持一致） =====
+      const VariantBase64Table = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=';
+
+      function variantBase64Encode(bytes) {
+        let result = '';
+        const blocks = Math.floor(bytes.length / 3);
+        const left = bytes.length % 3;
+        for (let i = 0; i < blocks; i++) {
+          const codingInt = bytes[3 * i] | (bytes[3 * i + 1] << 8) | (bytes[3 * i + 2] << 16);
+          result += VariantBase64Table[codingInt & 0x3f];
+          result += VariantBase64Table[(codingInt >> 6) & 0x3f];
+          result += VariantBase64Table[(codingInt >> 12) & 0x3f];
+          result += VariantBase64Table[(codingInt >> 18) & 0x3f];
+        }
+        if (left === 1) {
+          const codingInt = bytes[3 * blocks];
+          result += VariantBase64Table[codingInt & 0x3f];
+          result += VariantBase64Table[(codingInt >> 6) & 0x3f];
+        } else if (left === 2) {
+          const codingInt = bytes[3 * blocks] | (bytes[3 * blocks + 1] << 8);
+          result += VariantBase64Table[codingInt & 0x3f];
+          result += VariantBase64Table[(codingInt >> 6) & 0x3f];
+          result += VariantBase64Table[(codingInt >> 12) & 0x3f];
+        }
+        return result;
+      }
+
+      function encryptBytes(key, bytes) {
+        const result = new Uint8Array(bytes.length);
+        for (let i = 0; i < bytes.length; i++) {
+          result[i] = bytes[i] ^ ((key >> 8) & 0xff);
+          key = (result[i] & key) | 0x482D;
+        }
+        return result;
+      }
+
+      function generateLicenseString(type, count, userName, majorVersion, minorVersion) {
+        return `${type}#${userName}|${majorVersion}${minorVersion}#${count}#${majorVersion}3${minorVersion}6${minorVersion}#0#0#0#`;
+      }
+
+      function generateLicenseBytes(userName, majorVersion, minorVersion, count) {
+        const licenseString = generateLicenseString(1, count, userName, majorVersion, minorVersion);
+        const encoded = variantBase64Encode(encryptBytes(0x787, new TextEncoder().encode(licenseString)));
+        const data = new TextEncoder().encode(encoded);
+        return createZip('Pro.key', data);
+      }
+
+      // 最小 ZIP 写入（STORE 存储方式，无压缩）
+      const CRC32_TABLE = (() => {
+        const table = new Uint32Array(256);
+        for (let n = 0; n < 256; n++) {
+          let c = n;
+          for (let k = 0; k < 8; k++) {
+            c = (c & 1) ? (0xedb88320 ^ (c >>> 1)) : (c >>> 1);
+          }
+          table[n] = c >>> 0;
+        }
+        return table;
+      })();
+
+      function crc32(bytes) {
+        let crc = 0xffffffff;
+        for (let i = 0; i < bytes.length; i++) {
+          crc = CRC32_TABLE[(crc ^ bytes[i]) & 0xff] ^ (crc >>> 8);
+        }
+        return (crc ^ 0xffffffff) >>> 0;
+      }
+
+      function createZip(filename, data) {
+        const nameBytes = new TextEncoder().encode(filename);
+        const crc = crc32(data);
+        const now = new Date();
+        const dosTime = ((now.getHours() << 11) | (now.getMinutes() << 5) | (now.getSeconds() >> 1)) & 0xffff;
+        const dosDate = (((now.getFullYear() - 1980) << 9) | ((now.getMonth() + 1) << 5) | now.getDate()) & 0xffff;
+        const flags = 0x0800; // UTF-8 文件名
+        const localSize = 30 + nameBytes.length + data.length;
+        const centralSize = 46 + nameBytes.length;
+        const out = new Uint8Array(localSize + centralSize + 22);
+        const view = new DataView(out.buffer);
+        let offset = 0;
+
+        // Local file header
+        view.setUint32(offset, 0x04034b50, true); offset += 4;
+        view.setUint16(offset, 20, true); offset += 2;
+        view.setUint16(offset, flags, true); offset += 2;
+        view.setUint16(offset, 0, true); offset += 2; // STORE
+        view.setUint16(offset, dosTime, true); offset += 2;
+        view.setUint16(offset, dosDate, true); offset += 2;
+        view.setUint32(offset, crc, true); offset += 4;
+        view.setUint32(offset, data.length, true); offset += 4;
+        view.setUint32(offset, data.length, true); offset += 4;
+        view.setUint16(offset, nameBytes.length, true); offset += 2;
+        view.setUint16(offset, 0, true); offset += 2;
+        out.set(nameBytes, offset); offset += nameBytes.length;
+        out.set(data, offset); offset += data.length;
+
+        const centralOffset = offset;
+        // Central directory header
+        view.setUint32(offset, 0x02014b50, true); offset += 4;
+        view.setUint16(offset, 20, true); offset += 2;
+        view.setUint16(offset, 20, true); offset += 2;
+        view.setUint16(offset, flags, true); offset += 2;
+        view.setUint16(offset, 0, true); offset += 2;
+        view.setUint16(offset, dosTime, true); offset += 2;
+        view.setUint16(offset, dosDate, true); offset += 2;
+        view.setUint32(offset, crc, true); offset += 4;
+        view.setUint32(offset, data.length, true); offset += 4;
+        view.setUint32(offset, data.length, true); offset += 4;
+        view.setUint16(offset, nameBytes.length, true); offset += 2;
+        view.setUint16(offset, 0, true); offset += 2;
+        view.setUint16(offset, 0, true); offset += 2;
+        view.setUint16(offset, 0, true); offset += 2;
+        view.setUint16(offset, 0, true); offset += 2;
+        view.setUint32(offset, 0, true); offset += 4;
+        view.setUint32(offset, 0, true); offset += 4;
+        out.set(nameBytes, offset); offset += nameBytes.length;
+
+        // End of central directory
+        view.setUint32(offset, 0x06054b50, true); offset += 4;
+        view.setUint16(offset, 0, true); offset += 2;
+        view.setUint16(offset, 0, true); offset += 2;
+        view.setUint16(offset, 1, true); offset += 2;
+        view.setUint16(offset, 1, true); offset += 2;
+        view.setUint32(offset, centralSize, true); offset += 4;
+        view.setUint32(offset, centralOffset, true); offset += 4;
+        view.setUint16(offset, 0, true); offset += 2;
+
+        return out;
+      }
+
+      document.getElementById('gen-form').addEventListener('submit', function(event) {
+        event.preventDefault();
+        const status = document.getElementById('status');
+        const name = document.getElementById('name').value.trim();
+        const ver = document.getElementById('ver').value.trim();
+        const count = parseInt(document.getElementById('count').value, 10);
+
+        const match = /^(\d+)\.(\d+)/.exec(ver);
+        if (!name) {
+          status.textContent = currentLang === 'zh' ? '错误：请输入姓名' : 'Error: please enter a name';
+          return;
+        }
+        if (!match) {
+          status.textContent = currentLang === 'zh'
+            ? "错误：版本号格式应为 '主版本号.次版本号' (例如: 25.2)"
+            : "Error: version should be 'Major.Minor' (e.g. 25.2)";
+          return;
+        }
+        if (!Number.isFinite(count) || count < 1 || count > 999) {
+          status.textContent = currentLang === 'zh' ? '错误：用户数应为 1-999' : 'Error: user count must be 1-999';
+          return;
+        }
+
+        const major = parseInt(match[1], 10);
+        const minor = parseInt(match[2], 10);
+        const zipBytes = generateLicenseBytes(name, major, minor, count);
+        const blob = new Blob([zipBytes], { type: 'application/zip' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Custom.mxtpro';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+
+        status.textContent = currentLang === 'zh'
+          ? '已生成 Custom.mxtpro，检查浏览器下载'
+          : 'Generated Custom.mxtpro, check your downloads';
+      });
+    </script>
+  </body>
+</html>
+

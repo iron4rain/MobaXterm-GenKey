@@ -1,6 +1,14 @@
 # MobaXterm-GenKey
 你懂的！！
 
+## GitHub Pages（纯前端在线版）
+`docs/` 目录包含纯浏览器端实现的密钥生成页面（不依赖后端，逻辑与 `app.py` 一致，直接生成并下载 `Custom.mxtpro`）。
+
+部署方式：在仓库 Settings → Pages 中，将 Source 设为 `Deploy from a branch`，分支选择 `main`，目录选择 `/docs`，保存后即可通过 GitHub Pages 地址访问。
+
+- 页面文件：`docs/index.html`
+- 禁用 Jekyll：`docs/.nojekyll`
+
 ## 演示地址
 http://149.129.94.166:5000/
 
