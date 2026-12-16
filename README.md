@@ -4,7 +4,7 @@
 ## GitHub Pages（纯前端在线版）
 `gitpage-deploy/` 目录包含纯浏览器端实现的密钥生成页面（不依赖后端，逻辑与 `app.py` 一致，直接生成并下载 `Custom.mxtpro`）。
 
-部署方式：在仓库 Settings → Pages 中，将 Source 设为 `Deploy from a branch`，分支选择 `main`，目录选择 `/gitpage-deploy`，保存后即可通过 GitHub Pages 地址访问。
+部署方式：仓库使用 GitHub Actions 工作流 `.github/workflows/pages.yml`，将 `gitpage-deploy/` 目录发布到 GitHub Pages（Settings → Pages 的 Source 为 `GitHub Actions`）。
 
 - 页面文件：`gitpage-deploy/index.html`
 - 禁用 Jekyll：`gitpage-deploy/.nojekyll`
